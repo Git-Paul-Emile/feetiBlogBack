@@ -4,7 +4,7 @@ export const products: Product[] = [
   {
     slug: "tickets",
     index: "01",
-    name: "FEETI TICKETS",
+    name: "Fééti Store",
     eyebrow: "Billetterie digitalisée & tracking",
     title: "Vendez en ligne. Éliminez la fraude.",
     description:
@@ -56,7 +56,7 @@ export const products: Product[] = [
   {
     slug: "play",
     index: "02",
-    name: "FEETI PLAY",
+    name: "Fééti Play",
     eyebrow: "Streaming live & replay PPV",
     title: "Votre scène, sans aucune frontière.",
     description:
@@ -108,7 +108,7 @@ export const products: Product[] = [
   {
     slug: "acces",
     index: "03",
-    name: "FEETI ACCES",
+    name: "Fééti Access",
     eyebrow: "Contrôle d’accès & badges",
     title: "Un scan. Une seconde. Zéro bouchon.",
     description:
@@ -158,11 +158,11 @@ export const products: Product[] = [
   {
     slug: "na-feeti",
     index: "04",
-    name: "FEETI NA FEETI",
+    name: "Fééti Na Fééti",
     eyebrow: "Packs Boost & visibilité",
     title: "Passez en tête d’affiche.",
     description:
-      "FEETI NA FEETI combine les emplacements premium de la plateforme et nos canaux directs pour rendre votre événement incontournable.",
+      "Fééti Na Fééti combine les emplacements premium de la plateforme et nos canaux directs pour rendre votre événement incontournable.",
     accent: "#b89cff",
     soft: "#ece4ff",
     image: "https://images.unsplash.com/photo-1655720357872-ce227e4164ba?auto=format&fit=crop&w=1400&q=85",
@@ -203,7 +203,7 @@ export const products: Product[] = [
     ],
     quote:
       "Avec le Pack OR, nous avons vendu les 300 dernières places de notre spectacle en seulement quatre jours.",
-    quoteAttribution: "Promoteur de spectacle · FEETI NA FEETI",
+    quoteAttribution: "Promoteur de spectacle · Fééti Na Fééti",
     cta: "Boostez votre événement dès aujourd’hui",
     contact: "marketing@feeti.io",
   },

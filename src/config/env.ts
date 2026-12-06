@@ -25,6 +25,12 @@ const envSchema = z
     ),
     EMAIL_FROM: z.string().min(3).default("Feeti Blog <noreply@example.com>"),
     FRONTEND_BASE_URL: z.string().url().default("https://feetiblogfront.vercel.app"),
+    // URL de l'espace d'administration (blog-admin.feeti.[tld]) utilisée dans les e-mails admin.
+    // Absente : on retombe sur FRONTEND_BASE_URL.
+    ADMIN_FRONTEND_BASE_URL: z.preprocess(
+      (value) => (typeof value === "string" && value.trim() === "" ? undefined : value),
+      z.string().url().optional(),
+    ),
     DATABASE_URL: z.string().min(1),
     DIRECT_URL: z.string().min(1),
     CLOUDINARY_URL: z.string().min(1),

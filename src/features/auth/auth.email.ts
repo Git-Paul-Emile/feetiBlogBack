@@ -6,7 +6,10 @@ export async function sendAdminVerificationEmail(email: string, name: string, to
     throw new ServiceUnavailableError("L'envoi des e-mails n'est pas configuré sur le serveur.");
   }
 
-  const verificationUrl = new URL("/verifier-email", env.FRONTEND_BASE_URL);
+  const verificationUrl = new URL(
+    "/verifier-email",
+    env.ADMIN_FRONTEND_BASE_URL ?? env.FRONTEND_BASE_URL,
+  );
   verificationUrl.searchParams.set("token", token);
   const response = await fetch("https://api.resend.com/emails", {
     method: "POST",

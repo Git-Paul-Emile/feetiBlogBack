@@ -25,5 +25,7 @@ services:
         sync: false
       - key: FRONTEND_BASE_URL
         value: https://feetiblogfront.vercel.app
+      - key: ADMIN_FRONTEND_BASE_URL
+        sync: false
       - key: CORS_ORIGINS
         value: https://feetiblogfront.vercel.app
